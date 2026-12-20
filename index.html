@@ -4,19 +4,292 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Thomas Nguyen</title>
+    <meta name="description" content="Thomas Nguyen, Computer Science student at Stony Brook University working toward a career in cybersecurity.">
+
+    <script>document.documentElement.classList.add("js");</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600&family=IBM+Plex+Mono&display=swap">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
+    <div class="layout">
 
+        <!-- Sidebar -->
+        <header class="side">
+            <a class="avatar" href="#about" aria-label="Back to top">
+                <img src="images/profile.jpg" alt="Brooklyn Bridge and the Manhattan skyline at night">
+            </a>
 
+            <a class="name" href="#about">Thomas Nguyen</a>
 
+            <nav aria-label="Sections">
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#extracurriculars">Extracurriculars</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
 
+        <main id="main">
 
+            <!-- ABOUT -->
+            <section id="about" class="about" aria-labelledby="about-title">
+                <div class="tile-intro reveal">
+                    <div class="intro-text">
+                        <h1 id="about-title"><span class="sr-only">Hi, I'm Thomas</span><span class="typed" aria-hidden="true">Hi, I'm Thomas</span><span class="cursor" aria-hidden="true"></span></h1>
+                        <p class="lead">
+                            <span>I'm a junior studying Computer Science at Stony Brook University.</span>
+                            <span>I like cybersecurity.</span>
+                            <span>I'm into offensive security, red teaming, and blue teaming.</span>
+                        </p>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                            incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                            exercitation ullamco laboris.
+                        </p>
+                    </div>
+                </div>
 
+                <ul class="contacts reveal" aria-label="Contact links">
+                    <li>
+                        <a href="https://github.com/thmsngyy" target="_blank" rel="noopener noreferrer">
+                            <img class="icon" src="images/logos/github.svg" alt="">
+                            <span class="sr-only">GitHub</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/in/thmsnguyen/" target="_blank" rel="noopener noreferrer">
+                            <img class="icon" src="images/logos/linkedin.svg" alt="">
+                            <span class="sr-only">LinkedIn</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:thmsngyy@gmail.com">
+                            <img class="icon" src="images/logos/gmail.svg" alt="">
+                            <span class="sr-only">Email</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
 
+            <!-- PROJECTS -->
+            <section id="projects" aria-labelledby="projects-title">
+                <h2 id="projects-title" class="reveal">Projects</h2>
 
+                <article class="tile entry reveal">
+                    <p class="when">In progress</p>
+                    <div class="entry-body">
+                        <h3>AI Prompt Injection Lab</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla quis sem at
+                            nibh elementum imperdiet duis sagittis ipsum.
+                        </p>
+                        <p class="stack">Prompt Injection · AI Red Teaming · LLM Security · OWASP Top 10 for LLM · MITRE ATLAS · Python</p>
+                        <a class="gh-link" href="https://github.com/thmsngyy" target="_blank" rel="noopener noreferrer"><img src="images/logos/github.svg" alt="">View on GitHub<span class="sr-only">: AI Prompt Injection Lab</span></a>
+                    </div>
+                </article>
 
+                <article class="tile entry reveal">
+                    <p class="when">Sept 2026</p>
+                    <div class="entry-body">
+                        <h3>SOC Home Lab &amp; Incident Detection Environment</h3>
+                        <p>
+                            I built a virtual SOC lab where I simulate attacks on my own network using Kali Linux, detected that activity in a SIEM, and investigated and documented the response.
+                        </p>
+                        <ul class="points">
+                            <li>Combined SIEM, EDR, IDS/IPS, network traffic, and system logs to identify indicators of compromise</li>
+                            <li>Triaged suspicious files, URLs, and file hashes with VirusTotal and endpoint data</li>
+                            <li>Mapped attacker activity to MITRE ATT&amp;CK and the Cyber Kill Chain</li>
+                            <li>Followed incident-response playbooks: triage, investigation, containment, documentation, and remediation</li>
+                        </ul>
+                        <p class="stack">SIEM · EDR · IDS/IPS · Incident Response · MITRE ATT&amp;CK · VirusTotal</p>
+                        <a class="gh-link" href="https://github.com/thmsngyy" target="_blank" rel="noopener noreferrer"><img src="images/logos/github.svg" alt="">View on GitHub<span class="sr-only">: SOC Home Lab</span></a>
+                    </div>
+                </article>
 
+                <article class="tile entry reveal">
+                    <p class="when">May – Dec 2023</p>
+                    <div class="entry-body">
+                        <h3>Password Manager</h3>
+                        <p>A web app that stores a user's passwords behind a single master password.</p>
+                        <ul class="points">
+                            <li>Encrypted saved passwords with AES-256, so they're unreadable in the database but can be shown to their owner</li>
+                            <li>Hashed master passwords with bcrypt to verify logins without storing the password itself</li>
+                            <li>Stored user accounts and encrypted entries in a SQL database</li>
+                        </ul>
+                        <p class="stack">Cryptography · Encryption · Authentication · SQL</p>
+                        <a class="gh-link" href="https://github.com/thmsngyy" target="_blank" rel="noopener noreferrer"><img src="images/logos/github.svg" alt="">View on GitHub<span class="sr-only">: Password Manager</span></a>
+                    </div>
+                </article>
+            </section>
+
+            <!-- EDUCATION -->
+            <section id="education" aria-labelledby="education-title">
+                <h2 id="education-title" class="reveal">Education</h2>
+
+                <article class="tile entry reveal">
+                    <div class="logo">
+                        <img src="images/logos/stonybrook.png" alt="Stony Brook University logo">
+                    </div>
+                    <div class="entry-body">
+                        <div class="entry-head">
+                            <h3>Stony Brook University</h3>
+                            <p class="when">Expected May 2028</p>
+                        </div>
+                        <p class="sub">B.S. Computer Science</p>
+                        <p class="list-label">Relevant coursework</p>
+                        <ul class="plain two-col">
+                            <li>Offensive Security</li>
+                            <li>Computer Security</li>
+                            <li>Systems Fundamentals II</li>
+                            <li>Software Development</li>
+                            <li>Data Science</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="tile entry reveal">
+                    <div class="logo logo-fill">
+                        <img src="images/logos/sans.jpg" alt="SANS Institute logo">
+                    </div>
+                    <div class="entry-body">
+                        <div class="entry-head">
+                            <h3>SANS Institute</h3>
+                            <p class="when">Sept 2023</p>
+                        </div>
+                        <p class="sub">SEC275: Foundations: Computers, Technology &amp; Security</p>
+                        <p>Course awarded through the CyberStart America competition.</p>
+                        <a href="images/sans-sec275-certificate.jpg" target="_blank" rel="noopener noreferrer">View certificate of completion<span class="sr-only"> (opens image)</span></a>
+                    </div>
+                </article>
+
+                <article class="tile certs reveal">
+                    <h3>Certifications</h3>
+                    <ul class="plain">
+                        <li>
+                            <a href="https://www.credly.com/badges/65cbacaf-c781-48d0-be05-ecd4556d28dc" target="_blank" rel="noopener noreferrer">GIAC Foundational Cybersecurity Technologies (GFACT)</a>
+                        </li>
+                        <li>CompTIA Security+ <span class="status">In progress</span></li>
+                    </ul>
+                </article>
+            </section>
+
+            <!-- EXTRACURRICULARS: CTFs, competitions, clubs -->
+            <section id="extracurriculars" aria-labelledby="extracurriculars-title">
+                <h2 id="extracurriculars-title" class="reveal">Extracurriculars</h2>
+
+                <article class="tile entry reveal">
+                    <p class="when">2023 – 2024</p>
+                    <div class="entry-body">
+                        <h3>CyberStart America</h3>
+                        <p class="sub">CTF Competitor</p>
+                        <ul class="points">
+                            <li>Placed in the top 2% of players in capture-the-flag (CTF) challenges</li>
+                            <li>Earned a $3,000 scholarship for SANS SEC275 training and the GIAC GFACT certification</li>
+                            <li>Investigated simulated cyber incidents to practice web exploitation and digital forensics</li>
+                        </ul>
+                        <p class="stack">CTF · Web Exploitation · Digital Forensics · Cryptography · OSINT · Network Analysis · Linux · Python</p>
+                        <p class="list-label">Awards</p>
+                        <ul class="plain">
+                            <li><a href="https://badges.parchment.com/public/assertions/CWd2MRUfSAOMmt-EFz3N0A" target="_blank" rel="noopener noreferrer">National Cyber Scholar with Honors (2023)</a></li>
+                            <li><a href="https://badges.parchment.com/public/assertions/Zaz5sI6SRgCUzUySqENqoA" target="_blank" rel="noopener noreferrer">National Cyber Scholarship Finalist (2024)</a></li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="tile entry reveal">
+                    <p class="when">2024 – Present</p>
+                    <div class="entry-body">
+                        <h3>Vietnamese Student Association</h3>
+                        <p class="sub">Fundraising Chair · Stony Brook University</p>
+                        <ul class="points">
+                            <li>Created fundraisers generating about $1,500 in revenue</li>
+                            <li>Promoted cultural events and fundraisers through tabling and flyering, engaging with hundreds of students</li>
+                            <li>Helped run campus events alongside the cabinet and other student organizations</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="tile entry reveal">
+                    <p class="when">Month Year</p>
+                    <div class="entry-body">
+                        <h3>Extracurricular</h3>
+                        <p class="sub">Placeholder</p>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla quis sem at
+                            nibh elementum imperdiet duis sagittis ipsum.
+                        </p>
+                        <p class="stack">Lorem · Ipsum</p>
+                    </div>
+                </article>
+            </section>
+
+            <!-- SKILLS -->
+            <section id="skills" aria-labelledby="skills-title">
+                <h2 id="skills-title" class="reveal">Skills</h2>
+
+                <dl class="tile skills reveal">
+                    <div>
+                        <dt>Security concepts</dt>
+                        <dd>Incident Response, Threat Hunting, Digital Forensics, Malware Analysis, Network Analysis, Penetration Testing, Web Exploitation, OSINT</dd>
+                    </div>
+                    <div>
+                        <dt>Security tools</dt>
+                        <dd>SIEM, EDR, IDS/IPS, Sysmon, VirusTotal, Wireshark, tcpdump, Nmap, Burp Suite, Metasploit</dd>
+                    </div>
+                    <div>
+                        <dt>Frameworks</dt>
+                        <dd>MITRE ATT&amp;CK, Cyber Kill Chain, NIST, OWASP Top 10, OWASP Top 10 for LLM, MITRE ATLAS</dd>
+                    </div>
+                    <div>
+                        <dt>Languages</dt>
+                        <dd>Python, Bash, PowerShell, SQL, C, C++, Java, JavaScript, HTML/CSS</dd>
+                    </div>
+                    <div>
+                        <dt>Platforms &amp; tools</dt>
+                        <dd>Kali Linux, Linux, Windows, Active Directory, macOS, Docker, AWS, Git</dd>
+                    </div>
+                </dl>
+            </section>
+
+            <!-- CONTACT -->
+            <section id="contact" aria-labelledby="contact-title">
+                <h2 id="contact-title" class="reveal">Contact</h2>
+                <ul class="contacts labeled reveal">
+                    <li>
+                        <a href="https://github.com/thmsngyy" target="_blank" rel="noopener noreferrer">
+                            <img class="icon" src="images/logos/github.svg" alt="">
+                            <span>GitHub</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/in/thmsnguyen/" target="_blank" rel="noopener noreferrer">
+                            <img class="icon" src="images/logos/linkedin.svg" alt="">
+                            <span>LinkedIn</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:thmsngyy@gmail.com">
+                            <img class="icon" src="images/logos/gmail.svg" alt="">
+                            <span>Gmail</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <footer class="footer">
+                <p>&copy; 2026 Thomas Nguyen</p>
+            </footer>
+        </main>
+    </div>
 </body>
 </html>
